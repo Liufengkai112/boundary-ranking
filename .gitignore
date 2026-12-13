@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.venv-main/
+.venv-pate/
+.venv/
+venv/
+
+# 复现运行产物（replay.py 的输出目录、fetch.py 的原始归档缓存）
+replay-output*/
+raw-replay/
+cache/
+confirmatory-witnesses.json
+mpl-cache/
+
+# 系统文件
+.DS_Store
+Thumbs.db

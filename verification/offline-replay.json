@@ -1,0 +1,27 @@
+{
+  "input_mode": "compact_inputs",
+  "python": "3.12.14",
+  "comparison": {
+    "traces.csv": 102,
+    "radii.csv": 850,
+    "baselines.csv": 67,
+    "groups.csv": 21,
+    "nab.csv": 47,
+    "witnesses.jsonl": 386,
+    "nab_witnesses.json": 7,
+    "pate.csv": 34
+  },
+  "small_masks_x_radii": 1482,
+  "independent_checks": {
+    "gapped_cases": 150,
+    "sharp_bound_cases": 50,
+    "exathlon_witnesses": {
+      "endpoints": 152,
+      "envelope": 152,
+      "symmetric": 42,
+      "translate": 40
+    },
+    "nab_witnesses": 7,
+    "pilot": "matched"
+  }
+}

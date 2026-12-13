@@ -1,0 +1,10 @@
+# 本仓库带逐字节 SHA-256 清单（SHA256SUMS.json）：所有文件按原始字节存取，
+# 禁止任何换行符转换（Windows 上 core.autocrlf=true 会破坏校验）。
+* -text
+
+*.png binary
+*.pdf binary
+*.docx binary
+*.npz binary
+*.zip binary
+*.gz binary

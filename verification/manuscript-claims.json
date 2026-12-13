@@ -1,0 +1,19 @@
+{
+  "confirm": 23,
+  "eligible": 19,
+  "strict": 12,
+  "reversible": 7,
+  "actual_AUROC": 6,
+  "actual_PATE": 5,
+  "both": 4,
+  "PATE_only": [
+    "5_5_1000000_91"
+  ],
+  "AUROC_only": [
+    "4_5_1000000_90",
+    "5_1_100000_63"
+  ],
+  "case_witness_delta": 0.10943318900233424,
+  "NAB_reversible": 7,
+  "NAB_eligible": 21
+}

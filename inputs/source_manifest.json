@@ -1,0 +1,353 @@
+[
+  {
+    "path": "data/raw/ground_truth.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a61dde4e4b91812168ff0266562bdc3d421a3061",
+    "size": 1821,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/a61dde4e4b91812168ff0266562bdc3d421a3061",
+    "sha256": "07c743182da7a0ade145f2e7345cb99404349d47648a0188226ae7291f0602ce"
+  },
+  {
+    "path": "LICENSE",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "37c8398d194b539ff3600833e06f6b112aaac985",
+    "size": 10762,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/37c8398d194b539ff3600833e06f6b112aaac985",
+    "sha256": "f532f1489440067ee23aa90f11b2920e0c862575112d34321659c2a7a77c224d"
+  },
+  {
+    "path": "data/raw/app10/10_2_1000000_67.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "38aa06283e180513959c32f198710bef36435d8b",
+    "size": 21561855,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/38aa06283e180513959c32f198710bef36435d8b",
+    "sha256": "e12026ea04ba2e7b6f42a51bc436e7acd3521756f03ee34a30b92ccf759df55e"
+  },
+  {
+    "path": "data/raw/app10/10_3_1000000_75.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "fe45b7aaa740c3ae06eefc6661323db1caeaf956",
+    "size": 69253718,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/fe45b7aaa740c3ae06eefc6661323db1caeaf956",
+    "sha256": "6f617b7475162157c93d448e88806861f77fd7e3554e00136d0d168d006946c6"
+  },
+  {
+    "path": "data/raw/app10/10_4_1000000_79.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "31fb69b1517d029fd116e4dc91d0ac15511b8cf4",
+    "size": 72882315,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/31fb69b1517d029fd116e4dc91d0ac15511b8cf4",
+    "sha256": "0f99cc76e0771a89b32d1d79ef1f6e5f87e6aae66622e62e5e4c4221d2db02d6"
+  },
+  {
+    "path": "data/raw/app10/10_5_1000000_85.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "12204b26cd1d3bcc578df2caf9a38a700e14c9dc",
+    "size": 10958314,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/12204b26cd1d3bcc578df2caf9a38a700e14c9dc",
+    "sha256": "fb795c6606f2f16743dbadd6e721f37f1c2e0383b303a3d06eb3df4e4d0b5420"
+  },
+  {
+    "path": "data/raw/app1/1_2_100000_68.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a598f1af0452b55ffa22b436660b8d104a8ac295",
+    "size": 5139145,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/a598f1af0452b55ffa22b436660b8d104a8ac295",
+    "sha256": "af7e2a0866274d5a46cd51e5f3b4c194d5327927aad63769dbab275d142fabe6"
+  },
+  {
+    "path": "data/raw/app1/1_4_1000000_80.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a8fadfb838f3184cc33c6b0af39304e79256a0aa",
+    "size": 76025551,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/a8fadfb838f3184cc33c6b0af39304e79256a0aa",
+    "sha256": "caedf179c5a031099daa803bfc2cc84596c7de2c6bd4937d15c4154436cecae0"
+  },
+  {
+    "path": "data/raw/app1/1_5_1000000_86.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "3359ff37ab16aade03cc0344527b36c20cef7801",
+    "size": 7234633,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/3359ff37ab16aade03cc0344527b36c20cef7801",
+    "sha256": "7d30825047c49b3f0654622b44825634f6666d1bb83829ad5a3bbd0d47765ea4"
+  },
+  {
+    "path": "data/raw/app2/2_1_100000_60.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a7d5a17ba12a2b61cb44c7352f1dba86cfb8ad80",
+    "size": 57042757,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/a7d5a17ba12a2b61cb44c7352f1dba86cfb8ad80",
+    "sha256": "f176c13adcdabc969bcf4424d72b2141b4f92231581d1f32a979a120b449d6d9"
+  },
+  {
+    "path": "data/raw/app2/2_2_200000_69.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "8fc70f8f781c8a4c0c190778bc18fc82305463c2",
+    "size": 4969267,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/8fc70f8f781c8a4c0c190778bc18fc82305463c2",
+    "sha256": "43b0ab91cbfc8cfd623f7988a137d22a66ec1d37f34444a3dc64ff4c96d39084"
+  },
+  {
+    "path": "data/raw/app2/2_5_1000000_87.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b619dd74bbb1f749fdfe498eef5f6eb4d1249d57",
+    "size": 88052868,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/b619dd74bbb1f749fdfe498eef5f6eb4d1249d57",
+    "sha256": "a0237d30ae8094127799447e0d8ae41b5948dd9637c992ed2cc391b4470b28be"
+  },
+  {
+    "path": "data/raw/app2/2_5_1000000_88.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b5b22b7844cf7055159c45847a9bd61cd571a2d3",
+    "size": 7280678,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/b5b22b7844cf7055159c45847a9bd61cd571a2d3",
+    "sha256": "e672d0c5c3e670ac014ea75afb64dd283b0230ae3ee497d6bd02931e1804d470"
+  },
+  {
+    "path": "data/raw/app3/3_2_1000000_71.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "efa50d7fe6874df6a4ef38e5963250655f6b9500",
+    "size": 4308186,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/efa50d7fe6874df6a4ef38e5963250655f6b9500",
+    "sha256": "a4e334928dcc44e6f1a82833c906a7182feee2923eac553c21ebd4288c0f3026"
+  },
+  {
+    "path": "data/raw/app3/3_2_500000_70.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "2a1d01d91677e7f57e56c360c14a5b2f2e2d8676",
+    "size": 4390722,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/2a1d01d91677e7f57e56c360c14a5b2f2e2d8676",
+    "sha256": "6e5bf54467bd711eaa4c2e23de99065fa2de7f0ab7eb6f03ed9284b5e81a24a1"
+  },
+  {
+    "path": "data/raw/app3/3_4_1000000_81.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "0021e18eca7a50274e11a308fd544f07055a8795",
+    "size": 8793054,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/0021e18eca7a50274e11a308fd544f07055a8795",
+    "sha256": "274a8b558008e75478297402d566c0de61d63d3614f35554a1a2f97cbd00f4b2"
+  },
+  {
+    "path": "data/raw/app3/3_5_1000000_89.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "69905aad83bed76be12c026d2a1035c3eb2ca0aa",
+    "size": 11709464,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/69905aad83bed76be12c026d2a1035c3eb2ca0aa",
+    "sha256": "d11ae2fc08e2592921e147fb11854b9a5b3eca1dac62d939059542f0469fda1d"
+  },
+  {
+    "path": "data/raw/app4/4_1_100000_61/4_1_100000_61.z01",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "846f66b474db1d72e7575e417d863e3312f9666b",
+    "size": 52428800,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/846f66b474db1d72e7575e417d863e3312f9666b",
+    "sha256": "a0261811ee10e31ca6358e835ab25e2505f045806ea22d9493f0caa52238dd05"
+  },
+  {
+    "path": "data/raw/app4/4_1_100000_61/4_1_100000_61.z02",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "037d6ea702462b07873b87940d7503180a029ce9",
+    "size": 52428800,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/037d6ea702462b07873b87940d7503180a029ce9",
+    "sha256": "072de13df0ade5e1520ceb2a9cea5e936da68dec3c13e1ec6a4984949c62675a"
+  },
+  {
+    "path": "data/raw/app4/4_1_100000_61/4_1_100000_61.z03",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b3f9cff63ed8562a17ae6604706b34ddfe40c988",
+    "size": 52428800,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/b3f9cff63ed8562a17ae6604706b34ddfe40c988",
+    "sha256": "ade9133751d77133a4bc1ee878cee4320c91ec573624689445e1585ca7c4a118"
+  },
+  {
+    "path": "data/raw/app4/4_1_100000_61/4_1_100000_61.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "46de2320c2dba1eba6871b4e7192565541222c2f",
+    "size": 11161354,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/46de2320c2dba1eba6871b4e7192565541222c2f",
+    "sha256": "b70fca5878c3de0c611977266a8fa56db193b08d12a0abb461ef60e9a721f26c"
+  },
+  {
+    "path": "data/raw/app4/4_5_1000000_90.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "6c2383b905369bbd7fc7453cd6cf0f9ec2883b57",
+    "size": 7056009,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/6c2383b905369bbd7fc7453cd6cf0f9ec2883b57",
+    "sha256": "2570ee75bf79d0aae4e0d53ebcea36c9de47b4a3ba34fa6b52029f7b31adb733"
+  },
+  {
+    "path": "data/raw/app5/5_1_100000_63.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "5b17fd9ed1a38bf940ff879c2e0cd1c0cb57cc65",
+    "size": 51996474,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/5b17fd9ed1a38bf940ff879c2e0cd1c0cb57cc65",
+    "sha256": "03556cd0dd7ecb0007416c6beb5e6d67bbb691947b0376e073d2d4bf88bcc33f"
+  },
+  {
+    "path": "data/raw/app5/5_1_100000_64.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "91fec600c0c8374ca7c7a42a24b70167cc710d8e",
+    "size": 57044807,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/91fec600c0c8374ca7c7a42a24b70167cc710d8e",
+    "sha256": "7b267ae4f249e6f6913ab10581b8321f48d8c09a3b6026cd4c1f4a9347da5c94"
+  },
+  {
+    "path": "data/raw/app5/5_1_500000_62.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "df16fbb239f8d73fe13cadfa7a5010106e3df883",
+    "size": 72764636,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/df16fbb239f8d73fe13cadfa7a5010106e3df883",
+    "sha256": "70f6f83d6c32800ca70af22cf6774b13ab527b0a63f44c83bc8977229b481634"
+  },
+  {
+    "path": "data/raw/app5/5_2_1000000_72.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "da11666fc9819ec174d4fdc2b3b74def8b8b219d",
+    "size": 4545124,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/da11666fc9819ec174d4fdc2b3b74def8b8b219d",
+    "sha256": "1990a887e8f35049da8b941870616ce0c8a7df1ba729b099f4833b61cf788d4d"
+  },
+  {
+    "path": "data/raw/app5/5_4_1000000_82.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "a449dc684635b1d2c29b9beb3f0c213f0c531341",
+    "size": 7918090,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/a449dc684635b1d2c29b9beb3f0c213f0c531341",
+    "sha256": "50ddac8e21a4d4410f6466b631350ec355f6be04fc66cbefb877e1c166f97d0c"
+  },
+  {
+    "path": "data/raw/app5/5_5_1000000_91.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "98ff918a6def67c0846acd3d1a5f0dce596f2a66",
+    "size": 86955617,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/98ff918a6def67c0846acd3d1a5f0dce596f2a66",
+    "sha256": "f6851c04caafc72555ac2c083219db9e20caca16bdbd9f21abae93d7cdb87253"
+  },
+  {
+    "path": "data/raw/app5/5_5_1000000_92.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "155e1fd824dfffc22c95229a58a07f5ffe046ba8",
+    "size": 6733477,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/155e1fd824dfffc22c95229a58a07f5ffe046ba8",
+    "sha256": "0f2560331ad2d2862fbd75694a18b9b90d6d2baf828135e45d46fe791f916f52"
+  },
+  {
+    "path": "data/raw/app6/6_1_500000_65.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "b69a064843f3de9aa0368ffb5e17dac161ccb08e",
+    "size": 70540023,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/b69a064843f3de9aa0368ffb5e17dac161ccb08e",
+    "sha256": "e8a77aa39bd79cfd923155a967f1294ecb7d4c53f180de1e983aac30c537c847"
+  },
+  {
+    "path": "data/raw/app6/6_3_200000_76.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "f11aa83fa173d4072c394e3f87226eb0db350a6c",
+    "size": 62833250,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/f11aa83fa173d4072c394e3f87226eb0db350a6c",
+    "sha256": "e9eca9560c35e5dfbf91431f3f2334bfd9de1e71987bdad00f2d22f6ab7b06e0"
+  },
+  {
+    "path": "data/raw/app6/6_5_1000000_93.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "c4a0ac5abdf0ea6660dd1f9ca1308cd1ca938f58",
+    "size": 6843492,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/c4a0ac5abdf0ea6660dd1f9ca1308cd1ca938f58",
+    "sha256": "cf6d41ac316eab47f8d0959657636d5e98018d95254572484f635d14fc220fc1"
+  },
+  {
+    "path": "data/raw/app8/8_3_200000_73.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "dffd631fad4a0df1849275a79b6c92e0fd6d131d",
+    "size": 60060247,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/dffd631fad4a0df1849275a79b6c92e0fd6d131d",
+    "sha256": "409413ff8a4f24c43b03963e2ed60b3e0504e17b2af7121e05c049a12057b9f7"
+  },
+  {
+    "path": "data/raw/app8/8_4_1000000_77.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "18a5bfc0c2ecd5e7caab26ff21a6d68a9646681f",
+    "size": 81666949,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/18a5bfc0c2ecd5e7caab26ff21a6d68a9646681f",
+    "sha256": "72cdee8c028f36ca3b0bbf5b131956fb612d0b7508f4ec89905683898645e7d8"
+  },
+  {
+    "path": "data/raw/app8/8_5_1000000_83.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "1d81403af3eb1d7e45959564cfdc8be0f478f224",
+    "size": 11971967,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/1d81403af3eb1d7e45959564cfdc8be0f478f224",
+    "sha256": "975030fd9f06992e9e632a58f05e9e56d70a20915170afd30c73f23a9dd28bca"
+  },
+  {
+    "path": "data/raw/app9/9_2_1000000_66.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "63fe632c03899fdbcd03c2531775e55bab1141e2",
+    "size": 15240628,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/63fe632c03899fdbcd03c2531775e55bab1141e2",
+    "sha256": "4b4731bcb155f68c2d7bd29a19c1b8f3c78b5bc1d27f8e22631dac4f4f57619d"
+  },
+  {
+    "path": "data/raw/app9/9_3_500000_74.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "62d767285d864a69ec43d3e5ed82ade2b338d055",
+    "size": 69226089,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/62d767285d864a69ec43d3e5ed82ade2b338d055",
+    "sha256": "beeb1f20d52f6cd149bdcbf2332f0f1e5df94d416261fb08d61da5f9470e77b5"
+  },
+  {
+    "path": "data/raw/app9/9_4_1000000_78.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "141eb0b41c317538d53ff374e662ce9c005c8e1e",
+    "size": 81431063,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/141eb0b41c317538d53ff374e662ce9c005c8e1e",
+    "sha256": "ad74b59277fe98da8b663578eb6bfda8de9455eb0660970b10c0c834c5bf863f"
+  },
+  {
+    "path": "data/raw/app9/9_5_1000000_84.zip",
+    "mode": "100644",
+    "type": "blob",
+    "sha": "e14e32accb60ddd629e3a3d02220cfb0802871e4",
+    "size": 12020392,
+    "url": "https://api.github.com/repos/exathlonbenchmark/exathlon/git/blobs/e14e32accb60ddd629e3a3d02220cfb0802871e4",
+    "sha256": "7f5860c4b89b0b7ea28424210380b1bc6c64e8956ed77102482d812fb32f13d4"
+  }
+]

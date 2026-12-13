@@ -1,0 +1,34 @@
+MIT License
+
+Copyright (c) 2026 刘丰恺 (Liufengkai112)
+
+Permission is hereby granted, free of charge, to any person obtaining any of
+this software and associated documentation files (the "Software"), to deal in
+the Software without restriction, including without limitation the rights to
+use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies
+of the Software, and to permit persons to whom the Software is furnished to do
+so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+随仓库分发的以下材料不适用上述 MIT 许可，保留其原始许可：
+
+- inputs/cpu/（CPU 分格观测）、inputs/events.csv 与 inputs/coverage.csv（事件与
+  覆盖摘录）来自 Exathlon 基准数据，按该数据的许可 CC BY-NC-SA 4.0 提供。
+  说明见 licenses/Exathlon-README.md。来源：
+  https://github.com/exathlonbenchmark/exathlon
+- inputs/nab/ 与 inputs/nab_manifest.csv 中的异常分数与标注来自 Numenta Anomaly
+  Benchmark，MIT 许可，见 licenses/NAB-LICENSE.txt。
+- licenses/Exathlon-code-LICENSE.txt 为 Exathlon 源代码的 Apache License 2.0，
+  仅作说明之用。

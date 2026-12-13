@@ -1,0 +1,39 @@
+{
+  "title": "时序异常标注边界与检测器排名",
+  "frozen_before_confirmatory_scores": true,
+  "date": "2026-11-23",
+  "commit": "4101f6087f902fa150e392b65c957976faa84e40",
+  "cohort": "all 34 annotated traces, including split archives",
+  "development": [
+    1,
+    2,
+    3
+  ],
+  "confirmation": [
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10
+  ],
+  "time": "Unix 5-second bins, inclusive ends, per-second then per-bin mean",
+  "score": "A=100-min(node5..8 CPU Idle); require two valid nodes, [0,100]. B=causal EWMA of A half-life 20 seconds; reset after gaps>60 s",
+  "secondary": "C=absolute deviation of A from median of previous up to 12 valid A observations, resetting after >60s gap. First observation has C=0. Compare A vs C on same masks.",
+  "primary": "recorded extension exists; both full conventions inside observed span, each event visible and separated by >=1 valid background observation; strict nominal winner; measured per trace",
+  "envelopes": [
+    "all root vs all extended",
+    "independent endpoint choices",
+    "any integer end in envelope"
+  ],
+  "stress": "r=0..16 physical bins from root, both ends free; also fixed-duration translation; overlap original physical interval; common valid background separation",
+  "baselines": "single event, common shifts/expansion, independent model bounds; uniform product of distinct projected event intervals, reject invalid; deterministic seed 20261123 plus trace/family/r, first 100 and 1000 valid. Compare on Ue and U_r at first flip and R=16.",
+  "tolerance_metric": "PATE 0.1.1 if available; otherwise version-pin official source; buffers 4 valid observations each, one split include_zero false, 100 percentile thresholds, continuous, one worker",
+  "effect_cutoff": 0.005,
+  "sensitivity": "omit unknown events, preserve observed rows as background for omitted labels; leave one application out; drop trace(s) containing longest recorded extension in eligible confirmation data",
+  "case_selection": "development pilot event 3; report all actual confirmation flips; if showing extra example choose first by trace name within each outcome",
+  "inference": "finite cohort descriptive, no population intervals",
+  "external": "heterogeneous score C on Exathlon; optional independent NAB archival replication using regular natural real series, fixed detectors windowedGaussian and numenta, radii 0..16 observation steps",
+  "budget": "secondary pointwise Precision@K ceil(0.01*n), tie break earlier timestamp."
+}

@@ -1,0 +1,2 @@
+23 19 12 0 7 6
+All 19 eligible confirmatory lower bounds, nominal deltas and radii agree.
